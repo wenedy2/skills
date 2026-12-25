@@ -26,7 +26,7 @@ Look at the current repo to understand its starting state. Read whatever exists;
 - `docs/adr/` and any `src/*/docs/adr/` directories
 - `docs/agents/`: does this skill's prior output already exist?
 - `.scratch/`: a sign that a local-markdown issue tracker convention is already in use
-- Is the `triage` skill installed? (a `triage` skill folder alongside this one, or `triage` in your available skills.) This decides whether Section B runs at all.
+- Is the `triage` skill installed? Check that `C:\Users\wataru\.dsh\skills\triage\SKILL.md` exists with a file-listing tool or by reading its frontmatter; a `triage` skill folder alongside this one also counts. Installed Matt skills are manual-only and intentionally absent from your available-skills catalog, so the catalog alone cannot answer this: the file exists means installed. If you only read the file to check its metadata, do not treat its body as instructions during setup. This decides whether Section B runs at all.
 - [Bounded contexts](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense. Almost every repo has just one.
 
 ### 2. Present findings and ask
@@ -101,7 +101,7 @@ The block:
 [one-line summary of layout: "single-context" or "multi-context"]. See `docs/agents/domain.md`.
 ```
 
-On GitLab, end the `### Issue tracker` summary with: "Write merge request (MR) descriptions with the `pr` skill."
+On GitLab, end the `### Issue tracker` summary with: "When writing merge request (MR) descriptions, the user can run `/pr` for the PR/MR workflow."
 
 Include the `### Triage labels` sub-block, and write `docs/agents/triage-labels.md`, only when `triage` is installed and Section B ran. When it isn't, both are omitted.
 

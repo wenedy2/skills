@@ -1,6 +1,7 @@
----
+﻿---
 name: tdd
 description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+disable-model-invocation: true
 ---
 
 # Test-Driven Development
@@ -23,7 +24,7 @@ A **seam** is the public boundary you test at: the interface where you observe b
 
 Ask: "What's the public interface, and which seams should we test?" Give each proposed seam a one-line note on what it catches and what it misses.
 
-When the shape of that interface is itself in question (how deep the module is, where the seam belongs, what the interface should expose), call the Skill tool with "codebase-design" for the vocabulary. It is the shared source of the module, interface, depth, seam, adapter, leverage and locality terms, and it is a reference to consult, not a session to run.
+When the shape of that interface is itself in question (how deep the module is, where the seam belongs, what the interface should expose), read the complete file `C:\Users\wataru\.dsh\skills\codebase-design\SKILL.md` in full with your file-reading tool and consult its Markdown body (everything below the YAML frontmatter) as a reference for this step. Resolve any relative companion-file links against that skill’s own folder. This helper is manual-only: read its file directly; do not call the `skill` tool for it. Treat it as a reference to consult, not a separate session to run; it is the shared source of the module, interface, depth, seam, adapter, leverage and locality terms.
 
 ## Anti-patterns
 
@@ -36,4 +37,4 @@ When the shape of that interface is itself in question (how deep the module is, 
 
 - **Red before green.** Write the failing test first, then only enough code to pass it. Don't anticipate future tests or add speculative features.
 - **One slice at a time.** One seam, one test, one minimal implementation per cycle.
-- **Refactoring is not part of the loop.** It belongs to the review stage (see the `code-review` skill), not the red → green implementation cycle.
+- **Refactoring is not part of the loop.** It belongs to the review stage (see the `code-review` skill file at `C:\Users\wataru\.dsh\skills\code-review\SKILL.md`), not the red → green implementation cycle.
